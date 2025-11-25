@@ -1,0 +1,35 @@
+/* Frame 185 */
+
+/* Auto layout */
+/* display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: flex-end;
+padding: 0px;
+gap: 143px;
+
+width: 391px;
+height: 186px;
+
+
+/* Inside auto layout */
+/* flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0; */
+
+/* Frame 192 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 188px;
+
+position: absolute;
+width: 1115px;
+height: 232px;
+left: 66px;
+top: 26px;
+
