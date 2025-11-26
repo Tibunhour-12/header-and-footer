@@ -1,7 +1,7 @@
 "use strict";
 function header(){
         document.getElementById("header").innerHTML =`
-        <section class="max-w-[1440px] h-[80px] m-auto px-10 bg-white shadow-md flex justify-between items-center">
+        <section class="max-w-[1540px] h-[80px] m-auto px-10 bg-white shadow-md flex justify-between items-center">
             <div class="w-[80px] h-[70px] flex items-center">
                 <img src="../img/Libreshelf.png" alt="logo">
             </div>
